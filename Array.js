@@ -4,7 +4,7 @@
 
 // // indexing
 
-// console.log(number[1]) // 20 
+// console.log(number[1]) // 20  a
 // console.log(number[3]) // 40
 // console.log(number[5]) // 60
 // console.log(number[7]) // 80
