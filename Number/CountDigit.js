@@ -10,9 +10,3 @@
 // }
 // console.log(count)
 
-
-input  45678
-output = 5
-
-let num = 45678
-let count = 0 
