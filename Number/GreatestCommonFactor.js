@@ -7,3 +7,4 @@ while (b!==0){
     b=reminder
 }
 console.log(a)
+
