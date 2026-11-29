@@ -28,16 +28,30 @@
 // }
 // console.log(arr)
 
+// pandidrom
+// let arr = [1,2,3,2,1]
+// let orignal = arr
+// let start = 0
+// let end = arr.length-1
+// while(start<end){
+//     let temp = arr[start]
+//     arr[start]=arr[end]
+//     arr[end]=temp
+//     start++
+//     end--
+// }
+// let result = arr===orignal
+// console.log(result)
+
+
 let arr = [1,2,3,2,1]
 let orignal = arr
 let start = 0
-let end = arr.length-1
+let end = arr.length -1
 while(start<end){
     let temp = arr[start]
-    arr[start]=arr[end]
-    arr[end]=temp
+    arr[start] = arr[end]
+    arr[end]= temp
     start++
     end--
 }
-let result = arr===orignal
-console.log(result)
