@@ -1,19 +1,18 @@
 // Create a function that takes an array and returns the second largest number in the array.
-let arr = [21,32,2,3,2,4,3,5,5788979656,5,,7,8,9,789,809,8,67,56]
-function findSecondLargestNum(arr){
+function findSecondLargestNum(arr) {
     let first = -Infinity;
     let second = -Infinity;
-    for(let i = 0; i< arr.length; i++){
-       if(arr[i]>first){
-         let temp = arr[i]
-        first = second 
-        second= temp
-       }else if(arr[i]>second && arr[i]!==first){
-        second = arr[i]
-       }
 
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i] > first) {
+            second = first;
+            first = arr[i];
+        } else if (arr[i] > second && arr[i] !== first) {
+            second = arr[i];
+        }
     }
-return second
+
+    return second === -Infinity ? null : second;
 }
 
 console.log(findSecondLargestNum(arr))
